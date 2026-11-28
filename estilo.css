@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #1f2328;
+  background: #fafaf7;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+h1 {
+  line-height: 1.2;
+}
+
+a {
+  color: #0b5cad;
+}
+
+code {
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: #ececea;
+}
